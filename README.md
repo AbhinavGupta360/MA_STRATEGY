@@ -22,7 +22,7 @@ A **long position** is entered when:
 * 50-day Simple Moving Average (SMA) crosses **above** 200-day SMA
 * Position size = full available capital (no leverage)
 
-### 📤 Exit Rules
+### Exit Rules
 
 An open position is exited when **any one** of the following occurs:
 
@@ -34,12 +34,12 @@ An open position is exited when **any one** of the following occurs:
 
 ## Backtesting Assumptions & Limitations
 
-⚠️ **Important — Read This Carefully**
+**Important — Read This Carefully**
 
-* ❌ **Brokerage, taxes, STT, exchange charges, stamp duty, GST, and slippage are NOT included**
-* ❌ No transaction costs of any kind are considered
-* ❌ Survivorship bias exists (current NIFTY 50 stocks only)
-* ❌ No partial position sizing (all-in trades)
-* ❌ No intraday execution assumptions (uses daily close prices)
+* **Brokerage, taxes, STT, exchange charges, stamp duty, GST, and slippage are NOT included**
+* No transaction costs of any kind are considered
+* Survivorship bias exists (current NIFTY 50 stocks only)
+* No partial position sizing (all-in trades)
+* No intraday execution assumptions (uses daily close prices)
 
 Results shown are **theoretical** and not meant for live trading.
